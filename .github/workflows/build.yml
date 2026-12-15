@@ -1,10 +1,10 @@
 name: CUDA build
 
-# Workflows of a fork normally live on the upstream default branch; this
-# workflow also runs on the personal edidada/<default> branch, so push has no
-# branch filter.
+# Push events only run for the branch this fork actually works on:
+# edidada/master (upstream defaults to master and stays untouched).
 on:
   push:
+    branches: [edidada/master]
   pull_request:
   workflow_dispatch:
 
